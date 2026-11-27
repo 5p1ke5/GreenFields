@@ -23,6 +23,7 @@
 #macro ITEM_KATANA ItemEquipMelee("Katana", spr_iconKatana, 1, "An well-crafted katana.", spr_equipKatana, spr_equipKatanaAttack, 30, 4, -1, 180, 20)
 #macro ITEM_AXE ItemEquipMelee("Axe", spr_iconAxe, 1, "A big axe.", spr_equipAxe, spr_equipAxeAttack, 50, 6, -1, 300, 10)
 #macro ITEM_LIGHTSABER ItemEquipMelee("Lightsaber", spr_iconLightsaber, 1, "An elegant weapon for a more civilized age.", spr_equipLightsaber, spr_equipLightsaberAttack, 30, 4, -1, 180, 20)
+#macro ITEM_CHAINSAW ItemEquipMelee("Chainsaw", spr_iconChainsaw, 1, "A devastating chainsaw weapon.", spr_equipChainsawAttack, spr_equipChainsawAttack, 1, 0, 0, 5, 1)
 #macro ITEM_UNARMED ItemEquipMelee("Unarmed", spr_iconUnarmed, 1, "Martial arts.", spr_equipUnarmed, spr_equipUnarmedAttack, 10, 4, -1, 180, 20)
 #endregion
 

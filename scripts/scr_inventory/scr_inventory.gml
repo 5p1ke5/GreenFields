@@ -184,6 +184,114 @@ function ItemEquipMelee(_itemName, _icon = spr_iconBlank, _amount = 1, _descript
 	}
 }
 
+/// @function ItemEquipMeleeAuto(_itemName, _icon = spr_iconBlank, _amount = 1, _description = "", _sprite_index, _sprite_attack, _damage, _hsp, _vsp, _arclength, _swingSpeed)
+/// @description Will have melee weapons in here for later. For now is just a placeholder.
+/// @param _itemName <String> item's name.
+/// @param _icon <sprite> Sprite representation of item.
+/// @param _amount  quantity of item in stack.
+/// @param description A description of the item.
+/// @param _sprite_index Default sprite for the struct.
+/// @param _sprite_attack Sprite to use when attacking.
+/// @param _damage How much damage the weapon does.
+/// @param _hsp How much the user moves horizontally when using the weapon.
+/// @param _vsp How much the user moves veryically when using the weapon.
+/// @param _arcLength How wide the swing arc is.
+/// @param _swingSpeed How fast the weapon gets swung.
+function ItemEquipMeleeAuto(_itemName, _icon = spr_iconBlank, _amount = 1, _description = "", _sprite_index = spr_equipEmpty, _spriteAttack = spr_equipEmpty, _damage = noone, _hsp = 4, _vsp = -1, _arcLength = 270, _swingSpeed = _arcLength/(SECOND/3)) : ItemEquipMelee(_itemName, _icon, _amount, _description, _sprite_index, _spriteAttack, _damage, _hsp, _vsp, _arcLength, _swingSpeed) constructor
+{
+	//Sprite default is just the sprite index on init, sprite attack is the sprite that it will be set to for the attack.
+	spriteDefault = _sprite_index;
+	spriteAttack = _spriteAttack;
+	damage = _damage;
+	hsp = _hsp;
+	vsp = _vsp;
+	arcLength = _arcLength;
+	arc = 0;
+	swingSpeed = _swingSpeed;
+	swingDir = 1;
+	
+	
+	hurtbox = noone; //This will contain the generated hurtbox for the item.
+	
+	static Step = function()
+	{
+		//If a hurtbox exists, increments its arc. 
+		if (hurtbox)
+		{
+			//Once the arc is complete deletes the hitbox and sets the variable to noone and resets arc.
+			if (abs(arc) < abs(arcLength))
+			{
+				arc += (swingSpeed * swingDir);	
+			}
+			else
+			{
+				instance_destroy(hurtbox);
+				hurtbox = noone;
+				arc = 0;
+				sprite_index = spriteDefault;
+			}
+			
+			//Change the hurtbox's angle with the arc increment. 
+			var _arc = arc;
+			with (hurtbox)
+			{
+				angle = startAngle + _arc;
+			}
+		}
+	}
+	
+	static Fire = function(_user)
+	{
+		//Sets the sprite index to the attack sprite.
+		sprite_index = spriteAttack;
+		
+		//Creates hurtbox at user x, y, depth and sets reference.
+		var _x = _user.x;
+		var _y = _user.y;
+		var _depth = _user.depth;
+		hurtbox = instance_create_depth(_x, _y, _depth, obj_meleeHurtbox);
+		
+		swingDir = -_user.facing;
+		var _swingDir = swingDir;
+		var _damage = damage;
+		var _handAngle = _user.handAngle;
+		var _arcLength = arcLength;
+		var _startAngle = (_handAngle - (_arcLength/(2 * _swingDir)));
+		
+		with (hurtbox)
+		{
+			hurtbox_melee_intialize(_damage, _user, , , _startAngle);
+		}
+		
+		var _hsp = hsp;
+		var _vsp = vsp;
+		with (_user)
+		{
+			if (grounded)
+			{
+				vsp = phys_force_add(vsp, _vsp, abs(_vsp));
+			}
+			hsp = phys_force_add(hsp, _hsp * facing, abs(_hsp) * 2);
+			
+			//If grounded but moving upwards gives a bonus multijump
+			if (grounded) && (vsp < 0)
+			{
+				multiJumps++;
+			}
+		}
+	}
+	
+	static LeftButtonPressed = function(_user)
+	{
+		
+	}
+	
+	static LeftButton = function(_user)
+	{
+		Fire(_user);
+	}
+}
+
 /// @function ItemEquipFirearm(_itemName, _icon = spr_iconBlank, _amount = 1, _description = "", _sprite_index = spr_equipEmpty, _cooldown = game_get_speed(gamespeed_fps) / 4, _bullet = obj_bullet, _damage = noone)
 /// @description Constructor for an item struct that is used to fire the player's gun.
 /// @param _itemName <String> item's name.

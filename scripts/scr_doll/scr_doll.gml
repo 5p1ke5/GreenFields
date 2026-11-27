@@ -135,7 +135,10 @@ function doll_struct(_appearance)
 ///@description Sets which sprites are used in the draw event depending on what the doll is doing.
 function doll_animate()
 {
-	image_xscale = facing;
+	if (sign(image_xscale) != sign(facing))
+	{
+		image_xscale *= -1;	
+	}
 
 	if (grounded)
 	{
@@ -235,14 +238,14 @@ function doll_draw_ext(_x, _y, _color, _alpha)
 	
 	if (myHeld)
 	{
-		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, _x, _y, 1, image_xscale, handAngle, _color, _alpha);	
+		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, _x, _y, image_xscale, image_yscale, handAngle, _color, _alpha);	
 	}
 	
 	if (_twoHanded)
 	{
-		draw_sprite_ext(armSpriteB, 0, _x - (_twoHanded * image_xscale * 6), _y, 1, image_yscale, handAngle, _color, _alpha);
+		draw_sprite_ext(armSpriteB, 0, _x - (_twoHanded * image_xscale * 6), _y, image_xscale, image_yscale, handAngle, _color, _alpha);
 	}
-	draw_sprite_ext(armSpriteA, 0, _x, _y, 1, image_yscale, handAngle, _color, _alpha);
+	draw_sprite_ext(armSpriteA, 0, _x, _y, image_xscale, image_yscale, handAngle, _color, _alpha);
 }
 
 

@@ -16,6 +16,7 @@
 #macro ITEM_AUTOPISTOL ItemEquipFirearmAuto("Auto Pistol", spr_iconAutopistol, 50, "A fully automatic handgun.", spr_equipAutopistol, game_get_speed(gamespeed_fps)/4, obj_bullet, 10, false)
 #macro ITEM_SHOTGUN ItemEquipFirearm("Shotgun", spr_iconShotgun, 20, "A powerful shotgun.", spr_equipShotgun, game_get_speed(gamespeed_fps)/2, obj_bulletShotgun, 2, true)
 #macro ITEM_ASSAULTRIFLE ItemEquipFirearmAuto("Assault Rifle", spr_iconAssaultRifle, 60, "A rapid-fire rifle.", spr_equipAssaultRifle, game_get_speed(gamespeed_fps)/10, obj_bullet, 4, true)
+#macro ITEM_LASERRIFLE ItemEquipFirearmAuto("Laser Rifle", spr_iconLaserRifle, 60, "A futuristic laser rifle.", spr_equipLaserRifle, game_get_speed(gamespeed_fps)/10, obj_bulletBeam, 4, true)
 #macro ITEM_MACHINEGUN ItemEquipFirearmAuto("Machine Gun", spr_iconMachinegun, 60, "A powerful machine gun.", spr_equipMachinegun, game_get_speed(gamespeed_fps)/5, obj_bullet, 8, true)
 #macro ITEM_BAZOOKA ItemEquipFirearm("Bazooka", spr_iconBazooka, 4, "A bazooka that fires rockets.", spr_equipBazooka, game_get_speed(gamespeed_fps), obj_projectileMissile, noone, true)
 #macro ITEM_GRENADEGUN ItemEquipFirearm("Grenade Gun", spr_iconGrenadegun, 6, "A handgun the shoots explosive grenades.", spr_equipGrenadeGun, game_get_speed(gamespeed_fps)/2, obj_projectileGrenade, noone, true)
@@ -23,7 +24,7 @@
 #macro ITEM_KATANA ItemEquipMelee("Katana", spr_iconKatana, 1, "An well-crafted katana.", spr_equipKatana, spr_equipKatanaAttack, 30, 4, -1, 180, 20)
 #macro ITEM_AXE ItemEquipMelee("Axe", spr_iconAxe, 1, "A big axe.", spr_equipAxe, spr_equipAxeAttack, 50, 6, -1, 300, 10)
 #macro ITEM_LIGHTSABER ItemEquipMelee("Lightsaber", spr_iconLightsaber, 1, "An elegant weapon for a more civilized age.", spr_equipLightsaber, spr_equipLightsaberAttack, 30, 4, -1, 180, 20)
-#macro ITEM_CHAINSAW ItemEquipMeleeAuto("Chainsaw", spr_iconChainsaw, 1, "A devastating chainsaw weapon.", spr_equipChainsawAttack, spr_equipChainsawAttack, 4, 0, 0, 4, 2)
+#macro ITEM_CHAINSAW ItemEquipMeleeAuto("Chainsaw", spr_iconChainsaw, 1, "A devastating chainsaw weapon.", spr_equipChainsaw, spr_equipChainsawAttack, 4, 0, 0, 4, 2)
 #macro ITEM_UNARMED ItemEquipMelee("Unarmed", spr_iconUnarmed, 1, "Martial arts.", spr_equipUnarmed, spr_equipUnarmedAttack, 10, 4, -1, 180, 20)
 #endregion
 

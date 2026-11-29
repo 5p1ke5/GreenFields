@@ -40,7 +40,6 @@
     {"name":"inst_3BFDA49D","path":"rooms/room_badlands/room_badlands.yy",},
     {"name":"inst_6395073C","path":"rooms/room_badlands/room_badlands.yy",},
     {"name":"inst_357EDCDA","path":"rooms/room_badlands/room_badlands.yy",},
-    {"name":"inst_AD67104","path":"rooms/room_badlands/room_badlands.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -50,7 +49,6 @@
       ],"layers":[],"name":"Items","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"NPCs","depth":200,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_357EDCDA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_357EDCDA","objectId":{"name":"obj_npcBossBadlands","path":"objects/obj_npcBossBadlands/obj_npcBossBadlands.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":6592.0,"y":2368.0,},
-        {"$GMRInstance":"v4","%Name":"inst_AD67104","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_AD67104","objectId":{"name":"obj_npcBossBadlands","path":"objects/obj_npcBossBadlands/obj_npcBossBadlands.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":6848.0,"y":2352.0,},
       ],"layers":[],"name":"NPCs","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Zones","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_1EABA3C1","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1EABA3C1","objectId":{"name":"obj_zoneTransition","path":"objects/obj_zoneTransition/obj_zoneTransition.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":38.5,"x":0.0,"y":0.0,},

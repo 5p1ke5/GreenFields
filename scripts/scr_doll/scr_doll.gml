@@ -182,7 +182,7 @@ function doll_draw()
 	
 	if (!_twoHanded)
 	{
-		draw_sprite_ext(armSpriteB, 0, x, y, 1, image_yscale, handAngle, skinColor, 1);
+		draw_sprite_ext(armSpriteB, 0, x, y,  abs(image_xscale), image_yscale, handAngle, skinColor, 1);
 	}
 	
 	draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, image_yscale, drawAngle, skinColor, 1);
@@ -194,14 +194,14 @@ function doll_draw()
 	
 	if (myHeld)
 	{
-		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, x, y, 1, image_xscale, handAngle, c_white, 1);	
+		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, x, y,  abs(image_xscale), image_xscale, handAngle, c_white, 1);	
 	}
 	
 	if (_twoHanded)
 	{
-		draw_sprite_ext(armSpriteB, 0, x - (_twoHanded * image_xscale * 6), y, 1, image_yscale, handAngle, skinColor, 1);
+		draw_sprite_ext(armSpriteB, 0, x - (_twoHanded * image_xscale * 6), y,  abs(image_xscale), image_yscale, handAngle, skinColor, 1);
 	}
-	draw_sprite_ext(armSpriteA, 0, x, y, 1, image_yscale, handAngle, skinColor, 1);
+	draw_sprite_ext(armSpriteA, 0, x, y,  abs(image_xscale), image_yscale, handAngle, skinColor, 1);
 }
 
 
@@ -226,7 +226,7 @@ function doll_draw_ext(_x, _y, _color, _alpha)
 	
 	if (!_twoHanded)
 	{
-		draw_sprite_ext(armSpriteB, 0, _x, _y, 1, image_yscale, handAngle, _color, _alpha);
+		draw_sprite_ext(armSpriteB, 0, _x, _y, abs(image_xscale), image_yscale, handAngle, _color, _alpha);
 	}
 	
 	draw_sprite_ext(sprite_index, image_index, _x, _y, image_xscale, image_yscale, drawAngle, _color, _alpha);
@@ -238,14 +238,14 @@ function doll_draw_ext(_x, _y, _color, _alpha)
 	
 	if (myHeld)
 	{
-		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, _x, _y, 1, image_xscale, handAngle, _color, _alpha);	
+		draw_sprite_ext(myHeld.sprite_index, myHeld.image_index, _x, _y, abs(image_xscale), image_xscale, handAngle, _color, _alpha);	
 	}
 	
 	if (_twoHanded)
 	{
-		draw_sprite_ext(armSpriteB, 0, _x - (_twoHanded * image_xscale * 6), _y, 1, image_yscale, handAngle, _color, _alpha);
+		draw_sprite_ext(armSpriteB, 0, _x - (_twoHanded * image_xscale * 6), _y, abs(image_xscale), image_yscale, handAngle, _color, _alpha);
 	}
-	draw_sprite_ext(armSpriteA, 0, _x, _y, 1, image_yscale, handAngle, _color, _alpha);
+	draw_sprite_ext(armSpriteA, 0, _x, _y, abs(image_xscale), image_yscale, handAngle, _color, _alpha);
 }
 
 

@@ -366,6 +366,7 @@
     {"name":"spr_equipShotgun","order":11,"path":"sprites/spr_equipShotgun/spr_equipShotgun.yy",},
     {"name":"spr_equipUnarmed","order":9,"path":"sprites/spr_equipUnarmed/spr_equipUnarmed.yy",},
     {"name":"spr_equipUnarmedAttack","order":10,"path":"sprites/spr_equipUnarmedAttack/spr_equipUnarmedAttack.yy",},
+    {"name":"spr_flame","order":5,"path":"sprites/spr_flame/spr_flame.yy",},
     {"name":"spr_furniBathroomSInk","order":45,"path":"sprites/spr_furniBathroomSInk/spr_furniBathroomSInk.yy",},
     {"name":"spr_furniBedGreen","order":39,"path":"sprites/spr_furniBedGreen/spr_furniBedGreen.yy",},
     {"name":"spr_furniBedPurple","order":37,"path":"sprites/spr_furniBedPurple/spr_furniBedPurple.yy",},

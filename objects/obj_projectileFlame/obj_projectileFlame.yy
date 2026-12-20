@@ -33,7 +33,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_flame",
+    "path":"sprites/spr_flame/spr_flame.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

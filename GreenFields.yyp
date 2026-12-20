@@ -455,6 +455,7 @@
     {"id":{"name":"spr_equipUnarmed","path":"sprites/spr_equipUnarmed/spr_equipUnarmed.yy",},},
     {"id":{"name":"spr_equipUnarmedAttack","path":"sprites/spr_equipUnarmedAttack/spr_equipUnarmedAttack.yy",},},
     {"id":{"name":"spr_explosion","path":"sprites/spr_explosion/spr_explosion.yy",},},
+    {"id":{"name":"spr_flame","path":"sprites/spr_flame/spr_flame.yy",},},
     {"id":{"name":"spr_furniBathroomSInk","path":"sprites/spr_furniBathroomSInk/spr_furniBathroomSInk.yy",},},
     {"id":{"name":"spr_furniBedBlue","path":"sprites/spr_furniBedBlue/spr_furniBedBlue.yy",},},
     {"id":{"name":"spr_furniBedGreen","path":"sprites/spr_furniBedGreen/spr_furniBedGreen.yy",},},

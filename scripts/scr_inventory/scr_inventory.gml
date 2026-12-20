@@ -405,6 +405,84 @@ function ItemEquipFirearmAuto(_itemName, _icon = spr_iconBlank, _amount = 1, _de
 }
 
 
+
+
+
+/// @function ItemEquipFlamethrower(_itemName, _icon = spr_iconBlank, _amount = 1, _description = "", _sprite_index = spr_equipEmpty, _cooldown = game_get_speed(gamespeed_fps) / 4, _bullet = obj_flames, _damage = noone)
+/// @description Constructor for an item struct that is used to fire the player's gun.
+/// @param _itemName <String> item's name.
+/// @param _icon <sprite> Sprite representation of item.
+/// @param _amount  quantity of item in stack.
+/// @param _description Description of the name in the inventory.
+/// @param _sprite_index Sprite for the struct.
+/// @param _cooldownMax How many frames to wait between shots.
+/// @param _bullet Bullet object to fire.
+/// @param _damage How much damage the bullet object does. Defaults to noone. If value is noone doesn't set the damage for the bullet object.
+function ItemEquipFlamethrower(_itemName, _icon = spr_iconBlank, _amount = 1, _description = "", _sprite_index = spr_equipEmpty, _cooldownMax = game_get_speed(gamespeed_fps) / 4, _bullet = obj_bullet, _damage = noone, _twoHanded = false) : ItemEquip(_itemName, _icon, _amount, _description, _sprite_index) constructor
+{
+	damage = _damage;
+	cooldownMax = _cooldownMax;
+	cooldown = -1;
+	bullet = _bullet;
+	twoHanded = _twoHanded;
+	
+	// Increments coodlwon
+	static Step = function()
+	{
+		if (cooldown >= 0)
+		{
+			cooldown--;	
+		}
+	}
+	
+	static Fire = function(_user)
+	{
+		if (cooldown > 0)
+		{
+			exit;	
+		}
+		
+		//Check if the gun has ammo
+		if (amount <= 0)
+		{
+			//exit;	
+		}
+		else
+		{
+			amount--;	
+		}
+		
+
+		var _depth = _user.depth;
+		var _angle = _user.handAngle;
+		var _x = _user.x;
+		var _y = _user.y - 3;
+		var _xOffset = lengthdir_x(16, _angle);
+		var _yOffset = lengthdir_y(16, _angle);
+		var _bullet = instance_create_depth(_x + _xOffset, _y + _yOffset, _depth + 1, bullet);
+
+		var _speed = 8;
+		var _damage = damage;
+		var _owner = _user;
+		with (_bullet)
+		{
+			phys_initialize(0.1, 0.5, lengthdir_x(_speed, _angle), lengthdir_y(_speed, _angle))
+			hurtbox_initialize(_damage, _owner);
+		}
+
+		//Resets timer
+		cooldown = cooldownMax;
+	}	
+	
+	static LeftButton = function(_user)
+	{
+		Fire(_user);
+	}
+}
+
+
+
+
 /// @function itemPickup_initialize(_item)
 /// @description Initializes an itemPickup object from the passed item.
 function itemPickup_initialize(_item)

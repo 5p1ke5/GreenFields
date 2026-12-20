@@ -454,11 +454,11 @@ function ItemEquipFlamethrower(_itemName, _icon = spr_iconBlank, _amount = 1, _d
 		
 
 		var _depth = _user.depth;
-		var _angle = _user.handAngle;
+		var _angle = _user.handAngle + random_range(-5, 5);
 		var _x = _user.x;
 		var _y = _user.y - 3;
-		var _xOffset = lengthdir_x(16, _angle);
-		var _yOffset = lengthdir_y(16, _angle);
+		var _xOffset = lengthdir_x(32, _angle);
+		var _yOffset = lengthdir_y(32, _angle);
 		var _bullet = instance_create_depth(_x + _xOffset, _y + _yOffset, _depth + 1, bullet);
 
 		var _speed = 8;

@@ -75,7 +75,7 @@ function phys_force_add(_force, _accel, _max)
 
 
 /// @function phys_floor_collision() 
-/// @description Stops the player if they would touch a block vertically.
+/// @description Stops the player if they would touch a block vertically. Returns true if collided with something, false if not.
 function phys_floor_collision() 
 {
 	grounded = false;
@@ -106,7 +106,7 @@ function phys_floor_collision()
 			
 			vsp = 0;
 			vspExt = 0;
-			return;
+			return true;
 		}
 
 		//Exits loop early if going upwards cause then it doesn't need to bother with one way platform things.
@@ -132,14 +132,16 @@ function phys_floor_collision()
 				grounded = true;
 				vsp = 0;
 				vspExt = 0;
-				return;
+				return true;
 			}
 		}
 	}
+	
+	return false;
 }
 
 /// @function phys_wall_collision()
-/// @description Detects collision with walls. If a collision is detected then moves the calling instance as close to the wall as possible and stops them.
+/// @description Detects collision with walls. If a collision is detected then moves the calling instance as close to the wall as possible and stops them. Returns true if collided with something, false if not.
 function phys_wall_collision() 
 {
 	var _hspTotal = hsp + hspExt
@@ -154,9 +156,11 @@ function phys_wall_collision()
 	        x += _i - sign(_hspTotal);
 	        hsp = 0;
 			hspExt = 0;
-			return;
+			return true;
 		}	
 	}
+	
+	return false;
 }
 
 

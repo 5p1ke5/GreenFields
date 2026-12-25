@@ -244,9 +244,20 @@ function npc_input_fight(_target)
 	{
 		_equip = inventory[equipIndex];	
 	}
+	
 			
 	mouseX = _target.xprevious;
 	mouseY = _target.yprevious;
+	
+	
+	//If its a launcher weapon aims a little higher the farther the target is from the user.
+	if (is_instanceof(_equip, ItemEquipFlamethrower)) //Maybe I should make this a luancher thing.
+	{
+		//var _yMod = 128 * (RANGE_LONG / distance_to_point(_target.x, _target.y));
+		var _yMod = (160 * (distance_to_point(_target.x, _target.y) / RANGE_LONG)) - 32;
+		mouseY -= _yMod;
+		show_debug_message("mouseY: {0}, yMod: {1}", mouseY, _yMod);
+	}
 	
 	//I miiiiiight be able to just use the same code for this. Maybe ake a function? Might change as I refine melee weapons
 	if (is_instanceof(_equip, ItemEquipMelee))
@@ -263,7 +274,7 @@ function npc_input_fight(_target)
 		
 		return true;
 	}
-	else 
+	else
 	{
 		var _inRange = npc_input_moveto(_target, RANGE_LONG);
 		
@@ -279,8 +290,8 @@ function npc_input_fight(_target)
 			mLeftButton = (irandom(combatLevel/2) == 0);
 			mLeftButtonPressed = (irandom(combatLevel/2) == 0);
 			
-			return true
 		}
+		return true
 	}
 	
 	return false;

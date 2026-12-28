@@ -213,6 +213,7 @@
     {"name":"obj_rematch","order":3,"path":"objects/obj_rematch/obj_rematch.yy",},
     {"name":"obj_textField","order":3,"path":"objects/obj_textField/obj_textField.yy",},
     {"name":"room_arcademode","order":1,"path":"rooms/room_arcademode/room_arcademode.yy",},
+    {"name":"room_bossArena","order":1,"path":"rooms/room_bossArena/room_bossArena.yy",},
     {"name":"room_deathmatchClient","order":1,"path":"rooms/room_deathmatchClient/room_deathmatchClient.yy",},
     {"name":"room_deathmatchServer","order":2,"path":"rooms/room_deathmatchServer/room_deathmatchServer.yy",},
     {"name":"room_downtownMurderBuilding","order":4,"path":"rooms/room_downtownMurderBuilding/room_downtownMurderBuilding.yy",},

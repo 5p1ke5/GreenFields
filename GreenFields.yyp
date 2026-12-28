@@ -275,6 +275,7 @@
     {"id":{"name":"obj_zoneTransition","path":"objects/obj_zoneTransition/obj_zoneTransition.yy",},},
     {"id":{"name":"room_arcademode","path":"rooms/room_arcademode/room_arcademode.yy",},},
     {"id":{"name":"room_badlands","path":"rooms/room_badlands/room_badlands.yy",},},
+    {"id":{"name":"room_bossArena","path":"rooms/room_bossArena/room_bossArena.yy",},},
     {"id":{"name":"room_countryside","path":"rooms/room_countryside/room_countryside.yy",},},
     {"id":{"name":"room_deathmatch","path":"rooms/room_deathmatch/room_deathmatch.yy",},},
     {"id":{"name":"room_deathmatchClient","path":"rooms/room_deathmatchClient/room_deathmatchClient.yy",},},
@@ -614,6 +615,7 @@
     {"roomId":{"name":"room_menuRandMissionsAssassin","path":"rooms/room_menuRandMissionsAssassin/room_menuRandMissionsAssassin.yy",},},
     {"roomId":{"name":"room_industrialFactoryB","path":"rooms/room_industrialFactoryB/room_industrialFactoryB.yy",},},
     {"roomId":{"name":"room_introAirport","path":"rooms/room_introAirport/room_introAirport.yy",},},
+    {"roomId":{"name":"room_bossArena","path":"rooms/room_bossArena/room_bossArena.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

@@ -43,7 +43,7 @@
 
 #region rooms
 #macro ROOM_TITLE room_menuTitle
-#macro ROOM_TEST room_test
+#macro ROOM_TEST room_lavaFactory
 #macro ROOM_TUTORIAL room_downtownTutorial
 #macro ROOM_SETTINGS room_menuSettings
 #macro ROOM_SINGLEPLAYER room_downtown

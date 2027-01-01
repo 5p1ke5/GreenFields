@@ -1,1 +1,1 @@
-spawner_initialize(obj_npcRandom, , , , , true);
+spawner_initialize(obj_npcEnemy, , , , , true);

@@ -10,8 +10,8 @@
   "name":"obj_spring",
   "overriddenProperties":[],
   "parent":{
-    "name":"phys objects",
-    "path":"folders/Objects/phys objects.yy",
+    "name":"level features",
+    "path":"folders/Objects/level features.yy",
   },
   "parentObjectId":null,
   "persistent":false,

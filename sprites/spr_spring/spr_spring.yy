@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"phys objects",
-    "path":"folders/Sprites/phys objects.yy",
+    "name":"level features",
+    "path":"folders/Sprites/level features.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

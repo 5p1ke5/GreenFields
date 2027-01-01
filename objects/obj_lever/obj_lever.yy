@@ -38,5 +38,5 @@
     "path":"sprites/spr_lever/spr_lever.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

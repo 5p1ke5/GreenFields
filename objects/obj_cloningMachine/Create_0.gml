@@ -1,0 +1,1 @@
+spawner_initialize(obj_npcRandom, , , , , true);
